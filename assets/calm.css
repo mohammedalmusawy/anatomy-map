@@ -957,6 +957,15 @@ html[lang="en"] .pxen { display: inline; }
 .obw p { margin: 4px 0 10px; color: var(--muted); font-size: var(--t-sm); }
 .obtip { display: flex; gap: 12px; align-items: flex-start; margin: 0 0 16px; padding: 12px 14px; background: var(--accent-soft); color: var(--ink); border: 1px solid var(--line); border-radius: var(--r-sm); font-size: var(--t-sm); line-height: 1.85; }
 .obtip .si { flex: none; width: 36px; height: 36px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: var(--card); color: var(--accent); }
+.obread { margin: 0 0 18px; padding: 14px; background: var(--accent-soft); border: 1px solid var(--line); border-radius: 16px; }
+.obread h2 { display: flex; align-items: center; gap: 10px; margin: 0 0 2px; font-family: var(--title-font); font-size: var(--t-lg); }
+.obread h2 .si { flex: none; width: 36px; height: 36px; border-radius: 12px; display: flex; align-items: center; justify-content: center; background: var(--card); color: var(--accent); }
+.obread .sub { margin: 0 0 10px; }
+.obrl { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+.obr { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 10px 12px; min-width: 0; }
+.obr .obrn { grid-row: span 2; width: 32px; height: 32px; border-radius: 999px; background: var(--accent); color: var(--card); font: 800 .9rem/32px var(--title-font); font-style: normal; text-align: center; }
+.obr b { font-family: var(--title-font); }
+.obr p { margin: 0; font-size: var(--t-sm); line-height: 1.85; color: var(--ink); }
 .obsteps { list-style: none; margin: 0 0 18px; padding: 0; display: grid; gap: 10px; }
 @media (min-width: 760px) { .obsteps { grid-template-columns: 1fr 1fr; } }
 .obs { display: grid; grid-template-columns: auto 1fr; gap: 2px 12px; align-content: start; background: var(--card); border: 1px solid var(--line); border-radius: 16px; padding: 12px 14px; min-width: 0; }
