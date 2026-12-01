@@ -42,6 +42,17 @@
     show();
   }
 
+  // (1/12) «ليش صح» بالعربي + الإنكليزي (why_en)، و«ليش إجابتك خطأ» لكل خيار غلط (q.wrong[k] = {en, ar})
+  function whyHtml(q) {
+    if (!q.why && !q.why_en) return "";
+    return `<div class="why">💡 ${q.why_en ? `<span class="en" dir="ltr">${esc(q.why_en)}</span>` : ""}${q.why ? esc(q.why) : ""}</div>`;
+  }
+  function wrongHtml(q, k) {
+    const w = q.wrong && q.wrong[k];
+    if (!w) return "";
+    return `<div class="whyno">❌ ليش إجابتك خطأ: ${w.en ? `<span class="en" dir="ltr">${esc(w.en)}</span>` : ""}${w.ar ? esc(w.ar) : ""}</div>`;
+  }
+
   function show() {
     const { q, order } = round[pos];
     $("count").textContent = `سؤال ${pos + 1} من ${round.length}`;
@@ -78,7 +89,7 @@
     $("qen").classList.remove("noterm"); if (window.Listen) Listen.mark($("qen"));
     const fb = $("fb"), a = q.options[q.answer];
     // 76: الجواب الصحيح + «ليش صح» بكل الحالات (صح وخطأ)؛ إذا why ناقص ما ينكتب سطر فاضي
-    const why = q.why ? `<div class="why">💡 ${esc(q.why)}</div>` : "";
+    const why = whyHtml(q);
     const ans = `<div class="ans">الإجابة الصحيحة: <span class="en">${esc(a.en)}</span>${esc(a.ar)}</div>`;
     if (k === q.answer) {
       fb.className = "fb ok";
@@ -89,7 +100,7 @@
       wrong.push(q);
       wrongInfo.push({ q, picked: k });
       fb.className = "fb no";
-      fb.innerHTML = `<b>🔴 إجابة خاطئة</b>${ans}${why}`;
+      fb.innerHTML = `<b>🔴 إجابة خاطئة</b>${wrongHtml(q, k)}${ans}${why}`;
     }
     if (q.img && q.img.after) fb.insertAdjacentHTML("beforeend", qimg(q.img));
     if (q.perr) {   // (29/10) جواب الأستاذ هو المعتمد، وجنبه بين قوسين التصحيح المحتمل — سطر قصير، مرة وحدة
@@ -114,7 +125,7 @@
       return `<article class="mi"><div class="mq"><span class="n">${i + 1}</span><span class="en" dir="ltr">${esc(q.q_en)}</span><span class="ar">${esc(q.q_ar)}</span></div>
         <div class="mrow bad"><b>إجابتك:</b> <span class="en" dir="ltr">${esc(p.en)}</span><span class="ar">${esc(p.ar)}</span></div>
         <div class="mrow good"><b>الجواب الصحيح:</b> <span class="en" dir="ltr">${esc(a.en)}</span><span class="ar">${esc(a.ar)}</span></div>
-        ${q.why ? `<div class="why">💡 ${esc(q.why)}</div>` : ""}</article>`;
+        ${wrongHtml(q, picked)}${whyHtml(q)}</article>`;
     }).join("");
   }
 

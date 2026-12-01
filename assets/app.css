@@ -89,6 +89,10 @@ h1 { font-size: 26px; line-height: 1.4; margin: 10px 0 4px; }
 .fb .ans .en { display: block; text-align: left; }
 .fb .why { margin-top: 8px; color: var(--ink); }
 .fb.ok .ans, .fb.ok .why { font-weight: 500; }
+.fb .why .en, .whyno .en { display: block; text-align: left; margin-bottom: 2px; }
+.whyno { margin-top: 6px; color: var(--ink); font-weight: 500; }
+.opt .oa:empty, #qar:empty, .mi .ar:empty { display: none; }
+.qnote { font-size: 14px; color: var(--muted); margin: 0 0 8px; }
 .opt .mk { flex: none; align-self: center; font-weight: 700; font-size: 18px; }
 .opt.right .mk { color: var(--ok); }
 .opt.wrong .mk { color: var(--bad); }
