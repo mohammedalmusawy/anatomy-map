@@ -461,6 +461,12 @@ body[data-role="student"] .demo-role [data-role-set="student"], body[data-role="
 /* ═════ 🩻 الأطلس: [حسب الجسم | حسب العَرَض] + خريطة الجسم ═════ */
 .calm .wide2 { max-width: 760px; }
 @media (min-width: 900px) { .calm .wide2 { max-width: 1040px; } }
+/* (2/12) شريط الأطلس: «حسب الجسم | حسب العَرَض» + رابط «📐 الوضعيات» بنفس الشكل؛ يلتف تحت على الموبايل */
+.segw { display: flex; flex-wrap: wrap; gap: 8px; margin: 0 0 12px; }
+.segw .seg2 { flex: 2 1 260px; margin: 0; }
+.segl { flex: 1 1 140px; display: flex; align-items: center; justify-content: center; min-height: 52px; border: 1px solid var(--line); border-radius: 999px; background: var(--card); font: 700 var(--t-sm) var(--title-font); color: var(--brand); text-decoration: none; }
+.segl:hover { border-color: var(--brand); }
+.segl:focus-visible { outline: 2px solid var(--brand); outline-offset: 2px; }
 .seg2 { display: flex; gap: 0; border: 1px solid var(--line); border-radius: 999px; background: var(--card); padding: 4px; margin: 0 0 12px; }
 .seg2 button { flex: 1; min-height: 44px; border: 0; background: none; border-radius: 999px; font: 700 var(--t-sm) var(--title-font); color: var(--muted); cursor: pointer; }
 .seg2 button[aria-selected="true"] { background: var(--brand); color: var(--brand-ink); }
