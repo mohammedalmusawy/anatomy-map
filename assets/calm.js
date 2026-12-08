@@ -548,3 +548,37 @@
     }
   } catch (e) {}
 })();
+
+// ── زر «تطبيقاتي» (8/12/2026، لمحمد وحده): يطلع فقط بعد الدخول من صفحة تطبيقاته (?from=home) ويتذكّره الجهاز. الطلاب ما يشوفونه أبداً.
+(function () {
+  try {
+    let on = false;
+    try {
+      const u = new URL(location.href);
+      if (u.searchParams.get("from") === "home") {
+        on = true;
+        u.searchParams.delete("from");
+        history.replaceState(history.state, "", u.pathname + u.search + u.hash);
+        localStorage.setItem("am_home", "1");
+      }
+    } catch (e) {}
+    try { on = on || localStorage.getItem("am_home") === "1"; } catch (e) {}
+    if (!on || document.querySelector(".am-home")) return;
+    const css = document.createElement("style");
+    css.textContent = ".am-home{max-width:760px;margin:0 auto;padding-top:8px;display:flex}"
+      + ".am-home a{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:0 16px;border:1.5px solid var(--brand,#4B5A8A);border-radius:999px;background:var(--card,#FCFAF5);color:var(--brand,#4B5A8A);font-size:15px;font-weight:700;line-height:1.2;text-decoration:none}"
+      + ".am-home a:focus-visible{outline:2px solid var(--brand,#4B5A8A);outline-offset:2px}"
+      + ".am-home svg{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}"
+      + "[dir=ltr] .am-home svg{transform:scaleX(-1)}"
+      + "@media (min-width:900px){body:has(.wrap.wide2) .am-home{max-width:1040px}body:has(.wrap.hwrap) .am-home{max-width:1080px}body:has(.wrap>#ltabs) .am-home{max-width:1160px}}"
+      + "@media print{.am-home{display:none}}";
+    document.head.appendChild(css);
+    const NS = "http://www.w3.org/2000/svg", svg = document.createElementNS(NS, "svg"), p = document.createElementNS(NS, "path");
+    svg.setAttribute("viewBox", "0 0 24 24"); svg.setAttribute("aria-hidden", "true");
+    p.setAttribute("d", "M5 12h14M13 6l6 6-6 6"); svg.appendChild(p);
+    const a = document.createElement("a"), t = document.createElement("span"), nav = document.createElement("nav");
+    a.href = "https://mohammedalmusawy.com"; t.textContent = "تطبيقاتي"; a.append(svg, t);
+    nav.className = "am-home"; nav.setAttribute("aria-label", "رجوع لتطبيقاتي"); nav.appendChild(a);
+    document.body.prepend(nav);
+  } catch (e) {}
+})();
