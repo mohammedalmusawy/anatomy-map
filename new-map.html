@@ -5,26 +5,29 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>تعلّم التشريح</title>
 <script>/* ⚡ 17/11: سكربت تليغرام بس داخل تليغرام، وغير متزامن (كان يوقف رسم الصفحة لحد 75 ث إذا telegram.org بطيء أو محجوب) */(function(){try{var q=location.hash+location.search,s=null;try{s=sessionStorage.getItem("__telegram__initParams")}catch(e){}if(!(/tgWebApp/.test(q)||s||window.TelegramWebviewProxy||(window.external&&"notify" in window.external)))return;var t=document.createElement("script");t.src="https://telegram.org/js/telegram-web-app.js";t.async=true;t.onload=function(){window.dispatchEvent(new Event("am-tg"))};document.head.appendChild(t)}catch(e){}})();</script>
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Inter:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/fonts.min.css?v=13f308a09f">
 <style>
 :root{
-  --bg:var(--tg-theme-bg-color,#f6f7fb);
+  --bg:var(--tg-theme-bg-color,#FBF8F1);
   --card:var(--tg-theme-secondary-bg-color,#ffffff);
-  --text:var(--tg-theme-text-color,#14161c);
-  --hint:var(--tg-theme-hint-color,#7a8090);
-  --accent:var(--tg-theme-button-color,#2f7cf6);
+  --text:var(--tg-theme-text-color,#26231F);
+  --hint:var(--tg-theme-hint-color,#686156);
+  --accent:var(--tg-theme-button-color,#926A0C);
   --accent-text:var(--tg-theme-button-text-color,#ffffff);
   --line:color-mix(in srgb,var(--hint) 22%,transparent);
   --body:color-mix(in srgb,var(--hint) 34%,var(--card));
   --bone:#e9dcc3; --muscle:#e26d5a;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:var(--tg-theme-bg-color,#101318);--card:var(--tg-theme-secondary-bg-color,#1a1e26);
-  --text:var(--tg-theme-text-color,#eef0f4);--hint:var(--tg-theme-hint-color,#8a91a2);}}
+  --bg:var(--tg-theme-bg-color,#151419);--card:var(--tg-theme-secondary-bg-color,#1E1D23);
+  --text:var(--tg-theme-text-color,#EDE9E0);--hint:var(--tg-theme-hint-color,#A9A397);
+  --accent:var(--tg-theme-button-color,#F5C147);--accent-text:var(--tg-theme-button-text-color,#171512);}}
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
+/* 🎨 تصميم موحّد 9/12: ظل ناعم وحد خفيف (الألوان: ورق دافئ + ذهبي، الخط IBM Plex محلي بدل Google Fonts) */
+.mapwrap,.chip{box-shadow:0 1px 2px rgba(38,35,31,.05),0 2px 8px rgba(38,35,31,.05)}
+.mapwrap{border:1px solid var(--line)}
 html,body{margin:0;background:var(--bg);color:var(--text);font-family:"IBM Plex Sans Arabic",system-ui,sans-serif}
-.en{font-family:Inter,system-ui,sans-serif;direction:ltr;unicode-bidi:isolate}
+.en{font-family:"IBM Plex Sans Arabic",system-ui,sans-serif;direction:ltr;unicode-bidi:isolate}
 main{max-width:520px;margin:0 auto;padding:16px 16px 40px}
 .view{display:none}.view.on{display:block;animation:in .25s ease}
 @keyframes in{from{opacity:0;transform:translateY(6px)}to{opacity:1;transform:none}}
@@ -85,7 +88,7 @@ svg.body{display:block;width:100%;height:auto;max-height:66vh}
 .lines line{stroke:#2b3442;stroke-width:1}.lines circle{fill:#fff;stroke:#2b3442;stroke-width:1.4}
 .lines .sel line{stroke:#1f7ae0;stroke-width:1.6}.lines .sel circle{fill:#3fa2ff;stroke:#0d4f9c}
 .labels{position:absolute;inset:0;pointer-events:none;z-index:2;direction:ltr}
-.lbl{position:absolute;transform:translateY(-50%);font:600 11px/1.15 Inter,system-ui,sans-serif;color:#1d2530;white-space:nowrap;
+.lbl{position:absolute;transform:translateY(-50%);font:600 11px/1.15 "IBM Plex Sans Arabic",system-ui,sans-serif;color:#1d2530;white-space:nowrap;
   pointer-events:auto;cursor:pointer;padding:2px 4px;border-radius:5px;background:rgba(255,255,255,.72)}
 .lbl.r{text-align:left}.lbl.l{text-align:right;transform:translate(-100%,-50%)}
 .lbl.sel{background:#3fa2ff;color:#fff}
@@ -121,12 +124,12 @@ svg.body{display:block;width:100%;height:auto;max-height:66vh}
 .quiz{margin-top:10px;background:#18202c;color:#fff;border-radius:16px;padding:10px;display:none}
 .quiz.on{display:block}
 .qhead{display:flex;align-items:center;gap:8px;margin-bottom:8px}.qhead b{flex:1;font-size:14px}
-.qhead span{font:600 13px Inter,sans-serif;color:#ffcc33}.qhead button{border:0;background:none;color:#fff;font-size:20px;cursor:pointer}
+.qhead span{font:600 13px "IBM Plex Sans Arabic",sans-serif;color:#ffcc33}.qhead button{border:0;background:none;color:#fff;font-size:20px;cursor:pointer}
 .qopts{display:grid;grid-template-columns:1fr 1fr;gap:6px}
-.qopts button{border:0;border-radius:11px;padding:7px 9px;background:rgba(255,255,255,.1);color:#fff;font:600 12px/1.25 Inter,system-ui,sans-serif;text-align:left;direction:ltr;cursor:pointer}
+.qopts button{border:0;border-radius:11px;padding:7px 9px;background:rgba(255,255,255,.1);color:#fff;font:600 12px/1.25 "IBM Plex Sans Arabic",system-ui,sans-serif;text-align:left;direction:ltr;cursor:pointer}
 .qopts button small{display:block;font:11px "IBM Plex Sans Arabic",sans-serif;opacity:.7;direction:rtl;text-align:left}
 .qopts button.ok{background:#2e9e5b}.qopts button.no{background:#c0392b}
-.view-name{position:absolute;bottom:16px;right:12px;font:500 11px Inter,system-ui,sans-serif;color:#5d6675;z-index:3;direction:ltr}
+.view-name{position:absolute;bottom:16px;right:12px;font:500 11px "IBM Plex Sans Arabic",system-ui,sans-serif;color:#5d6675;z-index:3;direction:ltr}
 .hint{font-size:13px;color:var(--hint);margin:8px 2px 0}
 .term{cursor:pointer}.term.sel{background:color-mix(in srgb,var(--accent) 16%,transparent)}
 .term .dot{width:10px;height:10px;border-radius:3px;flex:none}
@@ -149,21 +152,21 @@ svg.body{display:block;width:100%;height:auto;max-height:66vh}
 .xstage.tall{max-height:none}.xstage.tall img{max-height:none;width:100%}
 .xdots{position:absolute;inset:0;margin:auto}
 .xdot{position:absolute;transform:translate(-50%,-50%);width:18px;height:18px;border-radius:50%;border:2px solid #fff;background:rgba(47,124,246,.85);
-  color:#fff;font:700 9.5px/14px Inter,sans-serif;text-align:center;cursor:pointer;box-shadow:0 0 0 2px rgba(0,0,0,.35)}
+  color:#fff;font:700 9.5px/14px "IBM Plex Sans Arabic",sans-serif;text-align:center;cursor:pointer;box-shadow:0 0 0 2px rgba(0,0,0,.35)}
 .xdot.sel{background:#ffcc33;color:#3b2a00;width:24px;height:24px;line-height:20px}
 .xdot.done{background:#2e9e5b}
-.xlbl{position:absolute;transform:translateY(-50%);font:600 10.5px/1.1 Inter,sans-serif;color:#fff;background:rgba(0,0,0,.62);padding:2px 5px;border-radius:5px;
+.xlbl{position:absolute;transform:translateY(-50%);font:600 10.5px/1.1 "IBM Plex Sans Arabic",sans-serif;color:#fff;background:rgba(0,0,0,.62);padding:2px 5px;border-radius:5px;
   white-space:nowrap;pointer-events:none;direction:ltr}
 .xinfo{background:var(--card);border-radius:14px;padding:12px 14px;margin-top:10px;display:none}
 .xinfo.on{display:flex;align-items:center;justify-content:space-between;gap:10px}
 .xinfo b{display:block;font-size:16px}.xinfo span{color:var(--hint);font-size:14px}
 .xinfo button{flex:none;border:0;background:var(--accent);color:var(--accent-text);font:inherit;font-size:13px;padding:8px 12px;border-radius:11px;cursor:pointer}
 .xinfo .opts{display:grid;grid-template-columns:1fr 1fr;gap:6px;width:100%}
-.xinfo .opts button{background:color-mix(in srgb,var(--text) 8%,transparent);color:var(--text);text-align:left;direction:ltr;font:600 12.5px Inter,sans-serif}
+.xinfo .opts button{background:color-mix(in srgb,var(--text) 8%,transparent);color:var(--text);text-align:left;direction:ltr;font:600 12.5px "IBM Plex Sans Arabic",sans-serif}
 .xinfo .opts button.ok{background:#2e9e5b;color:#fff}.xinfo .opts button.no{background:#c0392b;color:#fff}
 .xlegend{background:var(--card);border-radius:14px;margin:10px 0 0;padding:6px 34px 6px 12px;font-size:13px;columns:2;column-gap:14px}
 .xlegend li{break-inside:avoid;padding:4px 0;cursor:pointer}.xlegend li.sel{color:var(--accent)}
-.xlegend b{font:600 12px Inter,sans-serif;display:block;direction:ltr;text-align:right}.xlegend span{color:var(--hint);font-size:11.5px}
+.xlegend b{font:600 12px "IBM Plex Sans Arabic",sans-serif;display:block;direction:ltr;text-align:right}.xlegend span{color:var(--hint);font-size:11.5px}
 .xpos{background:var(--card);border-radius:16px;padding:4px 14px 12px;margin-top:12px}
 .xpos h3{font-size:15px;margin:12px 0 2px}
 .xpos dt{font-size:12px;color:var(--accent);font-weight:600;margin-top:10px}

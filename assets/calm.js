@@ -15,7 +15,7 @@
     const ms = [...document.querySelectorAll('meta[name="theme-color"]')];
     const m = ms[0] || document.head.appendChild(Object.assign(document.createElement("meta"), { name: "theme-color" }));
     ms.slice(1).forEach((x) => x.remove()); m.removeAttribute("media");
-    m.setAttribute("content", t === "dark" ? "#12151C" : "#4B5A8A");
+    m.setAttribute("content", t === "dark" ? "#151419" : "#FBF8F1");
   };
   const setTheme = (t) => { if (t === "dark") document.documentElement.dataset.theme = "dark"; else delete document.documentElement.dataset.theme; themeColor(t); };
   setTheme(LS.get("theme", "light"));

@@ -1011,3 +1011,90 @@ html[lang="en"] .obw .obgo::after { content: " ›"; }
 /* 📖 (22/11، ملاحظة محمد) القراءة الهادئة: بالشاشة العريضة (آيباد، الموبايل بالعرض، «عرض سطح المكتب») صف «الرئيسية · المحاضرات · صفحتي»
    كان يبقى بنص الشريط اللاصق فوق النص طول القراءة. أول ما تنزل يختفي (يبقى الرجوع والأدوات)، ويرجع لما تصعد لأول الصفحة. */
 @media (min-width: 720px) { .cbar.stuck .ndesk { display: none; } }
+
+/* ═════════════ 🎨 التصميم الموحّد (9/12/2026) — نظام تطبيقات محمد: _تصميم-موحّد/دليل-التصميم.md ═════════════
+   بصري بس (ألوان، خط، ظلال، حواف، مسافات) — ما يلمس محتوى ولا بنية ولا وظيفة.
+   لون واحد زاهٍ للموقع: الذهبي (data-app="learn") — يبدّل «النيلي الهادئ» القديم. الخط: IBM Plex Sans Arabic للكل (Cairo انشال من الواجهة).
+   الألوان المقاسة: ذهبي نص #926A0C على ورق #FBF8F1 = 4.62:1 · على البطاقة البيضاء 4.9:1 · أبيض على الذهبي 4.9:1 · نص على الخلفية الباهتة = --brand-deep (5.4:1)
+   داكن: #F5C147 على #151419 = 11:1. التركوازي/الأخضر المزرق ممنوع (للغدير). ألوان المواد الباهتة تبقى كتصنيف (مو لون واجهة). */
+:root {
+  --bg: #FBF8F1; --card: #FFFFFF; --ink: #26231F; --muted: #686156; --line: #E9E2D3;
+  --brand: #926A0C; --brand-ink: #FFFFFF; --brand-soft: #EEE7D6; --brand-deep: #7A560A; --accent-vivid: #E09E06;
+  --accent: #926A0C; --accent-soft: #F4EEDD; --hl: #F5E6B8;
+  --ok: #1E7A4C; --ok-soft: #E3F1E8; --bad: #B83232; --bad-soft: #F8E5E2; --warn: #A15C00;
+  --title-font: "IBM Plex Sans Arabic", "Segoe UI", Tahoma, "Noto Sans Arabic", system-ui, sans-serif;
+  --r: 16px; --r-sm: 10px; --r-lg: 24px;
+  --shadow-s: 0 1px 2px rgba(38, 35, 31, .05), 0 2px 8px rgba(38, 35, 31, .05);
+  --shadow-m: 0 2px 4px rgba(38, 35, 31, .05), 0 10px 28px rgba(38, 35, 31, .08);
+  --focus: 0 0 0 3px color-mix(in srgb, var(--brand) 35%, transparent);
+  --s-physics: #F1E4EC; --s-physics-ink: #86406A;   /* كان أخضر مزرق (قريب من الغدير) ← موف هادئ */
+}
+:root[data-theme="dark"] {
+  --bg: #151419; --card: #1E1D23; --ink: #EDE9E0; --muted: #A9A397; --line: #35333D;
+  --brand: #F5C147; --brand-ink: #171512; --brand-soft: #453B29; --brand-deep: #F5C147; --accent-vivid: #F5C147;
+  --accent: #F5C147; --accent-soft: #3A3224; --hl: #4D4228;
+  --ok: #4CC38A; --ok-soft: #1F3328; --bad: #F07A7A; --bad-soft: #3B2424; --warn: #E3A94A;
+  --shadow-s: 0 1px 2px rgba(0, 0, 0, .4); --shadow-m: 0 8px 28px rgba(0, 0, 0, .45);
+  --s-anatomy: #3A2A27; --s-radiography: #262C3B; --s-physics: #33262E; --s-physics-ink: #E6B3CC;
+}
+html .lang button[lang="ar"] { font-family: var(--body-font); font-weight: 700; }
+/* لمعة ذهبية هادئة خلف ترويسة الرئيسية بس (مو على كل الخلفية، حتى ما يبين حدّها تحت الشريط اللاصق) */
+.calm .idn { position: relative; isolation: isolate; }
+.calm .idn::before { content: ""; position: absolute; z-index: -1; inset: -28px -8px auto; height: 230px; pointer-events: none;
+  background: radial-gradient(closest-side, color-mix(in srgb, var(--accent-vivid) 14%, transparent), transparent); }
+.calm h1, .calm h2, .calm h3 { font-weight: 700; }
+.calm h1 { font-size: clamp(1.45rem, 1.1rem + 1.4vw, 1.95rem); line-height: 1.4; }
+.calm :focus-visible { outline: none; box-shadow: var(--focus); border-radius: var(--r-sm); }
+.calm input:focus-visible, .calm textarea:focus-visible, .calm select:focus-visible { outline: 2px solid var(--brand); outline-offset: 1px; box-shadow: none; }
+
+/* البطاقات: ظل ناعم + حد خفيف + حواف 16 (والكبيرة 24) */
+.calm .ccard, .calm .lcard, .calm .pcard, .calm .item, .calm .dev, .calm .tlist .trow, .calm .sltr, .calm .slpdf, .calm .pnav a,
+.calm .lsec, .calm .shot, .calm .q, .calm .opt, .calm .rcard, .calm .qotd, .calm .rec, .calm .tool, .calm .soon, .calm .nexam {
+  box-shadow: var(--shadow-s); border-color: var(--line); }
+.calm .hcard { border-radius: var(--r-lg); box-shadow: var(--shadow-s); }
+.calm .hcard.big { box-shadow: var(--shadow-m); background: linear-gradient(160deg, color-mix(in srgb, var(--brand-soft) 70%, var(--card)), var(--card)); }
+.calm .case { border-radius: var(--r-lg); box-shadow: var(--shadow-s); }
+.calm .ccard, .calm .lcard, .calm .item, .calm .dev, .calm .pnav a { border-radius: var(--r); }
+.calm .resume { border-radius: var(--r); box-shadow: var(--shadow-s); background: linear-gradient(135deg, var(--brand-soft), color-mix(in srgb, var(--brand-soft) 40%, var(--card))); }
+.calm .resume .go { color: var(--brand-deep); }
+@media (hover: hover) {
+  .calm .ccard, .calm .lcard, .calm .hcard, .calm .item, .calm .dev, .calm .pnav a { transition: transform .16s ease, box-shadow .16s ease, border-color .16s ease; }
+  .calm .ccard:hover, .calm .lcard:hover, .calm .hcard:hover, .calm .item:hover, .calm .dev:hover, .calm .pnav a:hover { box-shadow: var(--shadow-m); transform: translateY(-1px); border-color: color-mix(in srgb, var(--brand) 38%, var(--line)); }
+}
+.calm .ccard .si, .calm .hcard .si { border-radius: 16px; }
+.calm .lcard .num { border-radius: 12px; }
+
+/* الأزرار: الرئيسي بلون الموقع + ظل خفيف بنفس اللون، والثانوي بطاقة بحد خفيف */
+.calm .cbtn, .calm .btn, .calm .next { border-radius: var(--r); min-height: 48px; font-weight: 700; }
+.calm .cbtn:not(.ghost):not(.plain), .calm a.cbtn:not(.ghost):not(.plain), .calm .btn:not(.alt):not(.ghost), .calm .fab {
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--brand) 28%, transparent); }
+.calm .cbtn.ghost, .calm .btn.alt, .calm .btn2 { background: var(--card); color: var(--brand-deep); border: 1px solid var(--line); box-shadow: var(--shadow-s); }
+.calm .cbtn:active, .calm .btn:active, .calm .fab:active { transform: scale(.98); }
+.calm .fab { box-shadow: 0 6px 20px color-mix(in srgb, var(--brand) 32%, rgba(0, 0, 0, .1)); }
+
+/* التبويبات والشرائح: المحدد = بطاقة بظل خفيف، والنص عليه/على الباهت بالذهبي الغامق (≥4.5:1) */
+.calm .ctabs, .calm .dtabs { background: color-mix(in srgb, var(--line) 55%, var(--bg)); }
+.calm .ctab[aria-selected="true"], .calm .dtabs a.on { background: var(--card); color: var(--brand-deep); box-shadow: var(--shadow-s), 0 0 0 1px var(--line); }
+.calm .ltab[aria-selected="true"], .calm .seg button[aria-pressed="true"], .calm .chips .chip.on { background: var(--brand-soft); color: var(--brand-deep); }
+.calm .chips .chip.on { border-color: color-mix(in srgb, var(--brand) 60%, var(--line)); }
+.calm .ltabs { background: color-mix(in srgb, var(--bg) 92%, transparent); }
+.calm .nmob .nn[aria-current="page"], .calm .nn[aria-current="page"] { color: var(--brand-deep); }
+.calm .idn .brandline { display: inline-flex; padding: 3px 14px; border-radius: 999px; background: var(--accent-soft); color: var(--brand-deep); letter-spacing: 0; margin-bottom: 8px; }
+.calm .idn .st { color: var(--ink); font-weight: 600; }
+.calm .calmline { color: var(--brand-deep); font-weight: 500; }
+.calm .idn .ini { background: var(--accent-soft); color: var(--brand-deep); }
+.calm .revline { background: var(--accent-soft); border-color: transparent; }
+.calm .keyp, .calm .pvnote { border-color: transparent; background: var(--accent-soft); }
+.calm .blk .pa { border-inline-start-color: color-mix(in srgb, var(--brand) 45%, var(--line)); }
+.calm .rprog i { opacity: .8; }
+.calm .pbar { height: 6px; }
+.calm .blk figure img, .calm .slidesw img { border-radius: var(--r-sm); box-shadow: var(--shadow-s); }
+.calm .tpop { box-shadow: var(--shadow-m); }
+.calm input, .calm textarea, .calm select { font-family: var(--body-font); }
+.calm .search input, .calm .sbox input { border-radius: var(--r); box-shadow: var(--shadow-s); }
+/* روابط النص داخل الفقرات بالذهبي الغامق على الفاتح */
+.calm p a, .calm .rich a, .calm .txt a, .calm .src a, .calm .sub a, .calm .foot a, .calm .hint a { color: var(--brand-deep); }
+/* نص على الخلفية الباهتة (≥4.5:1): الذهبي الغامق بدل الذهبي الأساسي، والثانوي أفتح شوي بالداكن */
+.calm .term .ts, .calm .term .seecase, .calm .tm.on { color: var(--brand-deep); }
+html .gate .steps li.on { color: var(--brand-deep); }
+.calm .tourcard small, .calm .tourcard .sub, .calm .tourcard p { color: color-mix(in srgb, var(--muted) 70%, var(--ink)); }
