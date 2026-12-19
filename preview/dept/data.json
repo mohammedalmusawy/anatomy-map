@@ -131,11 +131,11 @@
    "subject_ar": "الوقاية",
    "items": [
     {
-     "lecture_id": "protection_p07",
-     "title_ar": "الكشف عن الإشعاع وقياسه",
-     "title_en": "Radiation Detection and Measurement",
+     "lecture_id": "protection_p05",
+     "title_ar": "تصنيف التعرض الإشعاعي",
+     "title_en": "Radiation protection for Classification of exposure",
      "kind": "practical",
-     "num": 7,
+     "num": 5,
      "readers_week": 70
     },
     {
@@ -147,11 +147,11 @@
      "readers_week": 68
     },
     {
-     "lecture_id": "protection_p09",
-     "title_ar": "مقاييس الجرعة الشخصية",
-     "title_en": "Personnel Dosimeters",
+     "lecture_id": "protection_p07",
+     "title_ar": "الكشف عن الإشعاع وقياسه",
+     "title_en": "Radiation Detection and Measurement",
      "kind": "practical",
-     "num": 9,
+     "num": 7,
      "readers_week": 68
     }
    ]
@@ -161,27 +161,27 @@
    "subject_ar": "الفحوصات",
    "items": [
     {
-     "lecture_id": "examinations_p05",
-     "title_ar": "طرق تصوير الجهاز الكبدي الصفراوي",
-     "title_en": "Methods of imaging the hepatobiliary system",
+     "lecture_id": "examinations_p02",
+     "title_ar": "بلع الباريوم",
+     "title_en": "Barium swallow",
      "kind": "practical",
-     "num": 5,
+     "num": 2,
      "readers_week": 70
     },
     {
-     "lecture_id": "examinations_t04",
-     "title_ar": "متابعة مرور التباين",
-     "title_en": "Lecture 4: Contrast Follow Through",
-     "kind": "theory",
+     "lecture_id": "examinations_p04",
+     "title_ar": "حقنة الباريوم الشرجية",
+     "title_en": "Barium enema",
+     "kind": "practical",
      "num": 4,
-     "readers_week": 66
+     "readers_week": 67
     },
     {
-     "lecture_id": "examinations_t06",
-     "title_ar": "تقليل الانغلاف المعوي",
-     "title_en": "Lecture 6: Reduction of an intussusception",
+     "lecture_id": "examinations_t01",
+     "title_ar": "مواد التباين",
+     "title_en": "Lecture 1: CONTRAST AGENTS",
      "kind": "theory",
-     "num": 6,
+     "num": 1,
      "readers_week": 66
     }
    ]
@@ -196,7 +196,7 @@
      "title_en": "Introduction to Computed Tomography & Limitations of Conventional Radiography",
      "kind": "practical",
      "num": 1,
-     "readers_week": 67
+     "readers_week": 26
     }
    ]
   },
@@ -205,28 +205,28 @@
    "subject_ar": "الأجهزة",
    "items": [
     {
-     "lecture_id": "equipment_p05",
-     "title_ar": "المرشِّحات (الترشيح) وطبقة نصف القيمة والإشعاع المتشتّت",
-     "title_en": "Filters: Types - Half-value layers - Scatter Radiation",
-     "kind": "practical",
+     "lecture_id": "equipment_t05",
+     "title_ar": "أنواع الشبكات (الغريد)",
+     "title_en": "Grid Types",
+     "kind": "theory",
      "num": 5,
      "readers_week": 69
     },
     {
-     "lecture_id": "equipment_t02",
-     "title_ar": "مولّدات الجهد العالي",
-     "title_en": "High Voltage Generators",
+     "lecture_id": "equipment_t03",
+     "title_ar": "أنبوب الأشعة السينية",
+     "title_en": "The X-Ray Tube",
      "kind": "theory",
-     "num": 2,
-     "readers_week": 64
+     "num": 3,
+     "readers_week": 62
     },
     {
-     "lecture_id": "equipment_p02",
-     "title_ar": "أنبوب الأشعة السينية (التجربة 3)",
-     "title_en": "X-ray Tube — Third Experiment in Practice",
+     "lecture_id": "equipment_p06",
+     "title_ar": "أنواع الشبكات (الغريد)",
+     "title_en": "Grid Types",
      "kind": "practical",
-     "num": 2,
-     "readers_week": 62
+     "num": 6,
+     "readers_week": 59
     }
    ]
   },
@@ -235,20 +235,12 @@
    "subject_ar": "الفيزياء",
    "items": [
     {
-     "lecture_id": "physics_p05",
-     "title_ar": "إنتاج الأشعة السينية وطيف الانبعاث وأشعة الكبح",
-     "title_en": "Experiment (5): X-ray Production, Emission spectrum and Bremsstrahlung",
-     "kind": "practical",
-     "num": 5,
+     "lecture_id": "physics_t08",
+     "title_ar": "العوامل المؤثرة في تباين الصورة",
+     "title_en": "Lecture 8: Factors affecting image contrast",
+     "kind": "theory",
+     "num": 8,
      "readers_week": 65
-    },
-    {
-     "lecture_id": "physics_p06",
-     "title_ar": "الإشعاع المميِّز وظاهرة التلألؤ",
-     "title_en": "Experiment (6): Characteristic Radiation and Luminescence Phenomenon",
-     "kind": "practical",
-     "num": 6,
-     "readers_week": 62
     },
     {
      "lecture_id": "physics_p02",
@@ -256,7 +248,15 @@
      "title_en": "X-ray Tube, Transformer, Rectifiers & X-ray Generator — Second Experiment in Practice",
      "kind": "practical",
      "num": 2,
-     "readers_week": 60
+     "readers_week": 64
+    },
+    {
+     "lecture_id": "physics_p03",
+     "title_ar": "محدِّدات أنبوب الأشعة السينية",
+     "title_en": "Experiment (3): Limitation of the x-ray tube (Line focus, Rotation anode tube and Heat rating)",
+     "kind": "practical",
+     "num": 3,
+     "readers_week": 64
     }
    ]
   },
@@ -265,28 +265,28 @@
    "subject_ar": "الحاسوب",
    "items": [
     {
-     "lecture_id": "computer_p01",
-     "title_ar": "برنامج مايكروسوفت إكسل",
-     "title_en": "Microsoft Excel 2010",
-     "kind": "practical",
-     "num": 1,
-     "readers_week": 66
-    },
-    {
-     "lecture_id": "computer_t01",
-     "title_ar": "مفهوم الذكاء الاصطناعي",
-     "title_en": "The Concept of Artificial Intelligence",
-     "kind": "theory",
-     "num": 1,
-     "readers_week": 64
-    },
-    {
      "lecture_id": "computer_t02",
      "title_ar": "الذكاء الاصطناعي في الهواتف الذكية",
      "title_en": "The Role of AI in Modern Smartphones",
      "kind": "theory",
      "num": 2,
-     "readers_week": 64
+     "readers_week": 66
+    },
+    {
+     "lecture_id": "computer_t06",
+     "title_ar": "صيانة الحاسوب وتشخيص الأعطال",
+     "title_en": "Computer Troubleshooting",
+     "kind": "theory",
+     "num": 6,
+     "readers_week": 53
+    },
+    {
+     "lecture_id": "computer_p01",
+     "title_ar": "برنامج مايكروسوفت إكسل",
+     "title_en": "Microsoft Excel 2010",
+     "kind": "practical",
+     "num": 1,
+     "readers_week": 45
     }
    ]
   },
@@ -300,85 +300,85 @@
      "title_en": "Crimes of the Baath Regime in Iraq — Summary 1",
      "kind": "theory",
      "num": 1,
-     "readers_week": 19
+     "readers_week": 27
     }
    ]
   }
  ],
  "hard_topics": [
   {
-   "topic_en": "Contrast Media (CM)",
-   "topic_ar": "أنواع مواد التباين",
-   "lecture_id": "examinations_t01",
-   "subject_ar": "الفحوصات",
-   "error_rate": 0.57,
-   "attempts": 25
-  },
-  {
-   "topic_en": "Outlines",
-   "topic_ar": "محاور المحاضرة",
-   "lecture_id": "equipment_t05",
-   "subject_ar": "الأجهزة",
+   "topic_en": "The Femur",
+   "topic_ar": "عظم الفخذ",
+   "lecture_id": "anatomy_t02",
+   "subject_ar": "التشريح",
    "error_rate": 0.52,
    "attempts": 89
   },
   {
-   "topic_en": "BARIUM ENEMA",
-   "topic_ar": "حقنة الباريوم الشرجية ومراجعة سريعة للتشريح",
-   "lecture_id": "examinations_t05",
-   "subject_ar": "الفحوصات",
-   "error_rate": 0.36,
-   "attempts": 40
+   "topic_en": "X-Ray Quantity and Intensity",
+   "topic_ar": "كمية الأشعة السينية وشدتها",
+   "lecture_id": "physics_p07",
+   "subject_ar": "الفيزياء",
+   "error_rate": 0.52,
+   "attempts": 38
   },
   {
-   "topic_en": "AP Femur: Mid- and Distal",
-   "topic_ar": "الإسقاط الأمامي الخلفي للجزء الأوسط والبعيد من عظم الفخذ",
-   "lecture_id": "radiography_t04",
-   "subject_ar": "التصوير",
+   "topic_en": "Radiological features of the knee joint",
+   "topic_ar": "الملامح الشعاعية لمفصل الركبة",
+   "lecture_id": "anatomy_t06",
+   "subject_ar": "التشريح",
    "error_rate": 0.36,
    "attempts": 52
   },
   {
-   "topic_en": "SINGLE CONTRAST STUDY",
-   "topic_ar": "التباين المفرد والمضاعفات",
-   "lecture_id": "examinations_t03",
-   "subject_ar": "الفحوصات",
+   "topic_en": "Dose Limits for Tissues and Organs",
+   "topic_ar": "حدود الجرعة للأنسجة والأعضاء",
+   "lecture_id": "protection_t04",
+   "subject_ar": "الوقاية",
    "error_rate": 0.34,
    "attempts": 63
+  },
+  {
+   "topic_en": "2- Anode & Target",
+   "topic_ar": "الأنود والهدف",
+   "lecture_id": "physics_p02",
+   "subject_ar": "الفيزياء",
+   "error_rate": 0.34,
+   "attempts": 48
   }
  ],
  "missed_questions": [
   {
-   "q_en": "For a true AP of the mid- and distal femur, the leg is rotated internally about:",
-   "q_ar": "للحصول على {{AP}} حقيقي للجزء الأوسط والبعيد من الفخذ، تُدوَّر الساق للداخل نحو:",
-   "lecture_id": "radiography_t04",
-   "subject_ar": "التصوير",
-   "error_rate": 0.63,
-   "attempts": 46
+   "q_en": "The suprapatellar bursa lies between quadriceps and:",
+   "q_ar": "يقع الجراب فوق الرضفة بين العضلة رباعية الرؤوس و:",
+   "lecture_id": "anatomy_t06",
+   "subject_ar": "التشريح",
+   "error_rate": 0.65,
+   "attempts": 26
   },
   {
-   "q_en": "Which purgative is used before barium enema?",
-   "q_ar": "أي مسهّل يُستعمل قبل حقنة الباريوم الشرجية؟",
-   "lecture_id": "examinations_t05",
-   "subject_ar": "الفحوصات",
+   "q_en": "The function of the focusing cup is to:",
+   "q_ar": "وظيفة كأس التركيز هي:",
+   "lecture_id": "physics_p02",
+   "subject_ar": "الفيزياء",
    "error_rate": 0.62,
    "attempts": 53
   },
   {
-   "q_en": "The first GI contrast study (1897) was performed using:",
-   "q_ar": "أول فحص للجهاز الهضمي بمادة تباين (1897) أُجري باستعمال:",
-   "lecture_id": "examinations_t01",
-   "subject_ar": "الفحوصات",
-   "error_rate": 0.59,
-   "attempts": 60
-  },
-  {
-   "q_en": "After the examination, the patient must not drive until the blurring of vision from Buscopan resolves, usually within:",
-   "q_ar": "بعد الفحص يجب ألّا يقود المريض حتى يزول تشوّش الرؤية من البوسكوبان، ويحدث ذلك عادةً خلال:",
-   "lecture_id": "examinations_t03",
-   "subject_ar": "الفحوصات",
+   "q_en": "A technologist receives an effective dose of 1.5 mSv every 3 months. Using the method of the lecture's examples, the annual effective dose is:",
+   "q_ar": "تقنيّ أشعة يتلقى جرعة فعّالة 1.5 mSv كل 3 أشهر. بطريقة أمثلة المحاضرة، الجرعة الفعّالة السنوية:",
+   "lecture_id": "protection_t04",
+   "subject_ar": "الوقاية",
    "error_rate": 0.53,
    "attempts": 15
+  },
+  {
+   "q_en": "Laterally the capsule attaches to the hollow on the medial surface of the:",
+   "q_ar": "تتصل الكبسولة من الجهة الوحشية بالتجويف على السطح الإنسي لـ:",
+   "lecture_id": "anatomy_t07",
+   "subject_ar": "التشريح",
+   "error_rate": 0.47,
+   "attempts": 13
   }
  ],
  "exam_period": {
