@@ -101,12 +101,12 @@
    "subject_ar": "التصوير",
    "items": [
     {
-     "lecture_id": "radiography_t06",
-     "title_ar": "الحفرة بين اللقمتين والرضفة",
-     "title_en": "Lecture 6: Intercondylar fossa and Patella",
-     "kind": "theory",
-     "num": 6,
-     "readers_week": 69
+     "lecture_id": "radiography_p03",
+     "title_ar": "تصوير الحوض",
+     "title_en": "Practical Lecture 3: Pelvis Radiography",
+     "kind": "practical",
+     "num": 3,
+     "readers_week": 71
     },
     {
      "lecture_id": "radiography_t04",
@@ -114,15 +114,15 @@
      "title_en": "Femur Radiography",
      "kind": "theory",
      "num": 4,
-     "readers_week": 59
+     "readers_week": 69
     },
     {
-     "lecture_id": "radiography_p03",
-     "title_ar": "تصوير الحوض",
-     "title_en": "Practical Lecture 3: Pelvis Radiography",
+     "lecture_id": "radiography_p04",
+     "title_ar": "تصوير عظم الفخذ",
+     "title_en": "Practical Lecture 4: Femur Radiography",
      "kind": "practical",
-     "num": 3,
-     "readers_week": 49
+     "num": 4,
+     "readers_week": 64
     }
    ]
   },
@@ -131,27 +131,27 @@
    "subject_ar": "الوقاية",
    "items": [
     {
+     "lecture_id": "protection_p09",
+     "title_ar": "مقاييس الجرعة الشخصية",
+     "title_en": "Personnel Dosimeters",
+     "kind": "practical",
+     "num": 9,
+     "readers_week": 70
+    },
+    {
+     "lecture_id": "protection_t01",
+     "title_ar": "تصنيف الإشعاع المؤين ومصادره",
+     "title_en": "Classification of Ionizing Radiation, Sources of Ionizing Radiation & Comparison of Radiation Doses",
+     "kind": "theory",
+     "num": 1,
+     "readers_week": 68
+    },
+    {
      "lecture_id": "protection_t04",
      "title_ar": "حدود الجرعة",
      "title_en": "Dose Limits",
      "kind": "theory",
      "num": 4,
-     "readers_week": 71
-    },
-    {
-     "lecture_id": "protection_p03",
-     "title_ar": "مبادئ الوقاية من الإشعاع",
-     "title_en": "The Principles of Radiological Protection",
-     "kind": "practical",
-     "num": 3,
-     "readers_week": 68
-    },
-    {
-     "lecture_id": "protection_p06",
-     "title_ar": "التعرّض الإشعاعي المهني (التجربة 6)",
-     "title_en": "Experiment 6: Occupational Radiation Exposure",
-     "kind": "practical",
-     "num": 6,
      "readers_week": 68
     }
    ]
@@ -161,20 +161,20 @@
    "subject_ar": "الفحوصات",
    "items": [
     {
-     "lecture_id": "examinations_p02",
-     "title_ar": "بلع الباريوم",
-     "title_en": "Barium swallow",
-     "kind": "practical",
+     "lecture_id": "examinations_t02",
+     "title_ar": "طرق تصوير الجهاز الهضمي",
+     "title_en": "Methods of Imaging the GIT",
+     "kind": "theory",
      "num": 2,
-     "readers_week": 70
+     "readers_week": 68
     },
     {
-     "lecture_id": "examinations_p04",
-     "title_ar": "حقنة الباريوم الشرجية",
-     "title_en": "Barium enema",
-     "kind": "practical",
-     "num": 4,
-     "readers_week": 68
+     "lecture_id": "examinations_t06",
+     "title_ar": "تقليل الانغلاف المعوي",
+     "title_en": "Lecture 6: Reduction of an intussusception",
+     "kind": "theory",
+     "num": 6,
+     "readers_week": 66
     },
     {
      "lecture_id": "examinations_t08",
@@ -196,7 +196,7 @@
      "title_en": "Introduction to Computed Tomography & Limitations of Conventional Radiography",
      "kind": "practical",
      "num": 1,
-     "readers_week": 48
+     "readers_week": 70
     }
    ]
   },
@@ -205,28 +205,28 @@
    "subject_ar": "الأجهزة",
    "items": [
     {
-     "lecture_id": "equipment_t03",
-     "title_ar": "أنبوب الأشعة السينية",
-     "title_en": "The X-Ray Tube",
+     "lecture_id": "equipment_t02",
+     "title_ar": "مولّدات الجهد العالي",
+     "title_en": "High Voltage Generators",
      "kind": "theory",
-     "num": 3,
-     "readers_week": 66
+     "num": 2,
+     "readers_week": 67
     },
     {
-     "lecture_id": "equipment_t05",
-     "title_ar": "أنواع الشبكات (الغريد)",
-     "title_en": "Grid Types",
+     "lecture_id": "equipment_t04",
+     "title_ar": "الفيلم الشعاعي والشاشات المقوّية والكاسيت وتحميض الصورة الكامنة",
+     "title_en": "Film, Intensifying Screens, Cassette & Processing the Latent Image",
      "kind": "theory",
-     "num": 5,
-     "readers_week": 66
-    },
-    {
-     "lecture_id": "equipment_p04",
-     "title_ar": "تركيب الفلم والشاشات المقوّية (التجربة 4)",
-     "title_en": "Construction of Film and Intensifying Screens — Fourth Experiment in Practice",
-     "kind": "practical",
      "num": 4,
-     "readers_week": 63
+     "readers_week": 64
+    },
+    {
+     "lecture_id": "equipment_p05",
+     "title_ar": "المرشِّحات (الترشيح) وطبقة نصف القيمة والإشعاع المتشتّت",
+     "title_en": "Filters: Types - Half-value layers - Scatter Radiation",
+     "kind": "practical",
+     "num": 5,
+     "readers_week": 62
     }
    ]
   },
@@ -235,12 +235,12 @@
    "subject_ar": "الفيزياء",
    "items": [
     {
-     "lecture_id": "physics_t03",
-     "title_ar": "محدِّدات أنبوب الأشعة",
-     "title_en": "Limitation of the X-ray Tube (Line Focus, Rotation Anode Tube and Heat Rating)",
+     "lecture_id": "physics_t01",
+     "title_ar": "مقدمة في الإشعاع",
+     "title_en": "Introduction",
      "kind": "theory",
-     "num": 3,
-     "readers_week": 70
+     "num": 1,
+     "readers_week": 69
     },
     {
      "lecture_id": "physics_p07",
@@ -248,15 +248,15 @@
      "title_en": "Experiment (7): Factors Influencing X-Ray Spectra and Output; The Linear X-ray Attenuation Coefficient; Interaction of X-ray with Matter",
      "kind": "practical",
      "num": 7,
-     "readers_week": 69
+     "readers_week": 65
     },
     {
-     "lecture_id": "physics_t05",
-     "title_ar": "إنتاج الأشعة السينية وطيف الانبعاث وأشعة الكبح",
-     "title_en": "Lecture 5: X-ray Production, Emission spectrum and Bremsstrahlung",
-     "kind": "theory",
-     "num": 5,
-     "readers_week": 67
+     "lecture_id": "physics_p04",
+     "title_ar": "تسخين وتبريد أنبوب الأشعة السينية",
+     "title_en": "Experiment (4): X-ray Tube Heating and Cooling — Factors Affecting the Heat Capacity",
+     "kind": "practical",
+     "num": 4,
+     "readers_week": 60
     }
    ]
   },
@@ -265,28 +265,28 @@
    "subject_ar": "الحاسوب",
    "items": [
     {
-     "lecture_id": "computer_t02",
-     "title_ar": "الذكاء الاصطناعي في الهواتف الذكية",
-     "title_en": "The Role of AI in Modern Smartphones",
-     "kind": "theory",
-     "num": 2,
-     "readers_week": 53
-    },
-    {
-     "lecture_id": "computer_p01",
-     "title_ar": "برنامج مايكروسوفت إكسل",
-     "title_en": "Microsoft Excel 2010",
-     "kind": "practical",
-     "num": 1,
-     "readers_week": 44
-    },
-    {
      "lecture_id": "computer_t03",
      "title_ar": "تطبيقات الذكاء الاصطناعي في التعليم والرعاية الصحية",
      "title_en": "AI Applications and Mechanisms in Education and Healthcare",
      "kind": "theory",
      "num": 3,
-     "readers_week": 43
+     "readers_week": 64
+    },
+    {
+     "lecture_id": "computer_t04",
+     "title_ar": "الذكاء الاصطناعي والمجتمع والأخلاقيات",
+     "title_en": "Artificial Intelligence, Society and Ethics",
+     "kind": "theory",
+     "num": 4,
+     "readers_week": 64
+    },
+    {
+     "lecture_id": "computer_t01",
+     "title_ar": "مفهوم الذكاء الاصطناعي",
+     "title_en": "The Concept of Artificial Intelligence",
+     "kind": "theory",
+     "num": 1,
+     "readers_week": 62
     }
    ]
   },
@@ -300,85 +300,85 @@
      "title_en": "Crimes of the Baath Regime in Iraq — Summary 1",
      "kind": "theory",
      "num": 1,
-     "readers_week": 58
+     "readers_week": 18
     }
    ]
   }
  ],
  "hard_topics": [
   {
-   "topic_en": "Line Focus Principle",
-   "topic_ar": "مبدأ البؤرة الخطية",
-   "lecture_id": "equipment_t03",
-   "subject_ar": "الأجهزة",
-   "error_rate": 0.57,
-   "attempts": 25
-  },
-  {
-   "topic_en": "Distortion",
-   "topic_ar": "التشوّه",
-   "lecture_id": "radiography_p02",
-   "subject_ar": "التصوير",
-   "error_rate": 0.57,
-   "attempts": 31
-  },
-  {
-   "topic_en": "Ionization Chamber",
-   "topic_ar": "حجرة التأيّن: المنحنى المميّز",
-   "lecture_id": "protection_p07",
-   "subject_ar": "الوقاية",
-   "error_rate": 0.52,
-   "attempts": 29
-  },
-  {
-   "topic_en": "Cassette",
-   "topic_ar": "الكاسيت",
-   "lecture_id": "equipment_p04",
-   "subject_ar": "الأجهزة",
-   "error_rate": 0.43,
-   "attempts": 41
-  },
-  {
-   "topic_en": "Contrast Medium used",
-   "topic_ar": "مادة التباين والتحضير",
+   "topic_en": "CONTRAST SWALLOW",
+   "topic_ar": "بلع التباين وتشريح المريء",
    "lecture_id": "examinations_t03",
    "subject_ar": "الفحوصات",
-   "error_rate": 0.41,
-   "attempts": 81
+   "error_rate": 0.52,
+   "attempts": 89
+  },
+  {
+   "topic_en": "Mobile Banking",
+   "topic_ar": "الخدمات المصرفية عبر الهاتف المحمول",
+   "lecture_id": "computer_t07",
+   "subject_ar": "الحاسوب",
+   "error_rate": 0.39,
+   "attempts": 43
+  },
+  {
+   "topic_en": "AP Femur: Mid- and Distal",
+   "topic_ar": "الإسقاط الأمامي الخلفي للجزء الأوسط والبعيد من عظم الفخذ",
+   "lecture_id": "radiography_t04",
+   "subject_ar": "التصوير",
+   "error_rate": 0.36,
+   "attempts": 52
+  },
+  {
+   "topic_en": "The Tibia",
+   "topic_ar": "الظنبوب (قصبة الساق)",
+   "lecture_id": "anatomy_t03",
+   "subject_ar": "التشريح",
+   "error_rate": 0.34,
+   "attempts": 63
+  },
+  {
+   "topic_en": "Anode & Target",
+   "topic_ar": "الأنود والهدف",
+   "lecture_id": "equipment_p02",
+   "subject_ar": "الأجهزة",
+   "error_rate": 0.34,
+   "attempts": 48
   }
  ],
  "missed_questions": [
   {
-   "q_en": "Each intensifying screen has how many main layers?",
-   "q_ar": "كم عدد الطبقات الرئيسية في كل شاشة مقوّية؟",
-   "lecture_id": "equipment_p04",
-   "subject_ar": "الأجهزة",
-   "error_rate": 0.64,
+   "q_en": "",
+   "q_ar": "ما تعريف التجارة الإلكترونية ({{E-Commerce}}) حسب المحاضرة؟",
+   "lecture_id": "computer_t07",
+   "subject_ar": "الحاسوب",
+   "error_rate": 0.65,
    "attempts": 15
   },
   {
-   "q_en": "The \"signal\" in SNR can be considered:",
-   "q_ar": "«الإشارة» في {{SNR}} يمكن عدّها:",
-   "lecture_id": "radiography_p02",
+   "q_en": "For a true AP of the mid- and distal femur, the leg is rotated internally about:",
+   "q_ar": "للحصول على {{AP}} حقيقي للجزء الأوسط والبعيد من الفخذ، تُدوَّر الساق للداخل نحو:",
+   "lecture_id": "radiography_t04",
    "subject_ar": "التصوير",
-   "error_rate": 0.6,
-   "attempts": 21
+   "error_rate": 0.63,
+   "attempts": 46
   },
   {
-   "q_en": "The two primary parts of the cathode are:",
-   "q_ar": "الجزءان الأساسيان للكاثود هما:",
-   "lecture_id": "equipment_t03",
+   "q_en": "The function of the anode is to:",
+   "q_ar": "وظيفة الأنود:",
+   "lecture_id": "equipment_p02",
    "subject_ar": "الأجهزة",
-   "error_rate": 0.5,
-   "attempts": 38
+   "error_rate": 0.62,
+   "attempts": 53
   },
   {
-   "q_en": "The high-voltage power supply produces:",
-   "q_ar": "يُنتج مصدر الجهد العالي:",
-   "lecture_id": "protection_p07",
-   "subject_ar": "الوقاية",
-   "error_rate": 0.43,
-   "attempts": 52
+   "q_en": "The lateral facet of the patella articulates with the:",
+   "q_ar": "الوجيه الوحشي للرضفة يتمفصل مع:",
+   "lecture_id": "anatomy_t03",
+   "subject_ar": "التشريح",
+   "error_rate": 0.53,
+   "attempts": 15
   }
  ],
  "exam_period": {
