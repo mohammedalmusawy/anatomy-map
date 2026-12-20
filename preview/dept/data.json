@@ -161,19 +161,19 @@
    "subject_ar": "الفحوصات",
    "items": [
     {
-     "lecture_id": "examinations_p02",
-     "title_ar": "بلع الباريوم",
-     "title_en": "Barium swallow",
+     "lecture_id": "examinations_p01",
+     "title_ar": "مواد التباين",
+     "title_en": "Contrast materials",
      "kind": "practical",
-     "num": 2,
+     "num": 1,
      "readers_week": 70
     },
     {
-     "lecture_id": "examinations_p04",
-     "title_ar": "حقنة الباريوم الشرجية",
-     "title_en": "Barium enema",
+     "lecture_id": "examinations_p03",
+     "title_ar": "وجبة الباريوم",
+     "title_en": "Barium meal",
      "kind": "practical",
-     "num": 4,
+     "num": 3,
      "readers_week": 67
     },
     {
@@ -196,7 +196,7 @@
      "title_en": "Introduction to Computed Tomography & Limitations of Conventional Radiography",
      "kind": "practical",
      "num": 1,
-     "readers_week": 26
+     "readers_week": 34
     }
    ]
   },
@@ -205,27 +205,27 @@
    "subject_ar": "الأجهزة",
    "items": [
     {
-     "lecture_id": "equipment_t05",
-     "title_ar": "أنواع الشبكات (الغريد)",
-     "title_en": "Grid Types",
+     "lecture_id": "equipment_t04",
+     "title_ar": "الفيلم الشعاعي والشاشات المقوّية والكاسيت وتحميض الصورة الكامنة",
+     "title_en": "Film, Intensifying Screens, Cassette & Processing the Latent Image",
      "kind": "theory",
-     "num": 5,
+     "num": 4,
      "readers_week": 69
     },
     {
-     "lecture_id": "equipment_t03",
-     "title_ar": "أنبوب الأشعة السينية",
-     "title_en": "The X-Ray Tube",
+     "lecture_id": "equipment_t02",
+     "title_ar": "مولّدات الجهد العالي",
+     "title_en": "High Voltage Generators",
      "kind": "theory",
-     "num": 3,
+     "num": 2,
      "readers_week": 62
     },
     {
-     "lecture_id": "equipment_p06",
-     "title_ar": "أنواع الشبكات (الغريد)",
-     "title_en": "Grid Types",
+     "lecture_id": "equipment_p05",
+     "title_ar": "المرشِّحات (الترشيح) وطبقة نصف القيمة والإشعاع المتشتّت",
+     "title_en": "Filters: Types - Half-value layers - Scatter Radiation",
      "kind": "practical",
-     "num": 6,
+     "num": 5,
      "readers_week": 59
     }
    ]
@@ -235,12 +235,20 @@
    "subject_ar": "الفيزياء",
    "items": [
     {
-     "lecture_id": "physics_t08",
-     "title_ar": "العوامل المؤثرة في تباين الصورة",
-     "title_en": "Lecture 8: Factors affecting image contrast",
+     "lecture_id": "physics_t07",
+     "title_ar": "العوامل المؤثرة في طيف الأشعة وخرجها ومعامل التوهين الخطي وتفاعل الأشعة مع المادة",
+     "title_en": "Lecture 7: Factors Influencing X-Ray Spectra and Output; The Linear X-ray Attenuation Coefficient; Interaction of X-ray with Matter",
      "kind": "theory",
-     "num": 8,
+     "num": 7,
      "readers_week": 65
+    },
+    {
+     "lecture_id": "physics_p01",
+     "title_ar": "مقدمة في الإشعاع وأنواعه",
+     "title_en": "Conventional Radiological Equipment Technology — First Experiment in practice: Introduction",
+     "kind": "practical",
+     "num": 1,
+     "readers_week": 64
     },
     {
      "lecture_id": "physics_p02",
@@ -248,14 +256,6 @@
      "title_en": "X-ray Tube, Transformer, Rectifiers & X-ray Generator — Second Experiment in Practice",
      "kind": "practical",
      "num": 2,
-     "readers_week": 64
-    },
-    {
-     "lecture_id": "physics_p03",
-     "title_ar": "محدِّدات أنبوب الأشعة السينية",
-     "title_en": "Experiment (3): Limitation of the x-ray tube (Line focus, Rotation anode tube and Heat rating)",
-     "kind": "practical",
-     "num": 3,
      "readers_week": 64
     }
    ]
@@ -265,27 +265,27 @@
    "subject_ar": "الحاسوب",
    "items": [
     {
-     "lecture_id": "computer_t02",
-     "title_ar": "الذكاء الاصطناعي في الهواتف الذكية",
-     "title_en": "The Role of AI in Modern Smartphones",
+     "lecture_id": "computer_t01",
+     "title_ar": "مفهوم الذكاء الاصطناعي",
+     "title_en": "The Concept of Artificial Intelligence",
      "kind": "theory",
-     "num": 2,
+     "num": 1,
      "readers_week": 66
     },
     {
-     "lecture_id": "computer_t06",
-     "title_ar": "صيانة الحاسوب وتشخيص الأعطال",
-     "title_en": "Computer Troubleshooting",
+     "lecture_id": "computer_t05",
+     "title_ar": "شبكات الحاسوب والأمن",
+     "title_en": "Computer Networks and Security",
      "kind": "theory",
-     "num": 6,
+     "num": 5,
      "readers_week": 53
     },
     {
-     "lecture_id": "computer_p01",
-     "title_ar": "برنامج مايكروسوفت إكسل",
-     "title_en": "Microsoft Excel 2010",
-     "kind": "practical",
-     "num": 1,
+     "lecture_id": "computer_t07",
+     "title_ar": "التجارة الإلكترونية والخدمات المصرفية الإلكترونية",
+     "title_en": "E-Commerce and Electronic Banking Services",
+     "kind": "theory",
+     "num": 7,
      "readers_week": 45
     }
    ]
@@ -300,85 +300,85 @@
      "title_en": "Crimes of the Baath Regime in Iraq — Summary 1",
      "kind": "theory",
      "num": 1,
-     "readers_week": 27
+     "readers_week": 36
     }
    ]
   }
  ],
  "hard_topics": [
   {
-   "topic_en": "The Femur",
-   "topic_ar": "عظم الفخذ",
-   "lecture_id": "anatomy_t02",
+   "topic_en": "The Ankle Joint",
+   "topic_ar": "مفصل الكاحل",
+   "lecture_id": "anatomy_t07",
    "subject_ar": "التشريح",
    "error_rate": 0.52,
    "attempts": 89
   },
   {
-   "topic_en": "X-Ray Quantity and Intensity",
-   "topic_ar": "كمية الأشعة السينية وشدتها",
-   "lecture_id": "physics_p07",
-   "subject_ar": "الفيزياء",
-   "error_rate": 0.52,
-   "attempts": 38
+   "topic_en": "Parallel Grid",
+   "topic_ar": "الشبكة المتوازية وقطع الشبكة",
+   "lecture_id": "equipment_p06",
+   "subject_ar": "الأجهزة",
+   "error_rate": 0.37,
+   "attempts": 66
   },
   {
-   "topic_en": "Radiological features of the knee joint",
-   "topic_ar": "الملامح الشعاعية لمفصل الركبة",
-   "lecture_id": "anatomy_t06",
-   "subject_ar": "التشريح",
+   "topic_en": "Added Filtration, Luminescence and X-ray Fluorescence",
+   "topic_ar": "الترشيح المضاف والتلألؤ والفلورة بالأشعة السينية",
+   "lecture_id": "physics_p06",
+   "subject_ar": "الفيزياء",
    "error_rate": 0.36,
    "attempts": 52
   },
   {
-   "topic_en": "Dose Limits for Tissues and Organs",
-   "topic_ar": "حدود الجرعة للأنسجة والأعضاء",
-   "lecture_id": "protection_t04",
-   "subject_ar": "الوقاية",
-   "error_rate": 0.34,
-   "attempts": 63
-  },
-  {
-   "topic_en": "2- Anode & Target",
-   "topic_ar": "الأنود والهدف",
-   "lecture_id": "physics_p02",
-   "subject_ar": "الفيزياء",
+   "topic_en": "Knee Joint Capsule",
+   "topic_ar": "كبسولة مفصل الركبة",
+   "lecture_id": "anatomy_t06",
+   "subject_ar": "التشريح",
    "error_rate": 0.34,
    "attempts": 48
+  },
+  {
+   "topic_en": "Electromagnetic Radiation Characteristics — Key Wave Parameters",
+   "topic_ar": "خصائص الإشعاع الكهرومغناطيسي",
+   "lecture_id": "physics_p01",
+   "subject_ar": "الفيزياء",
+   "error_rate": 0.33,
+   "attempts": 53
   }
  ],
  "missed_questions": [
   {
-   "q_en": "The suprapatellar bursa lies between quadriceps and:",
-   "q_ar": "يقع الجراب فوق الرضفة بين العضلة رباعية الرؤوس و:",
-   "lecture_id": "anatomy_t06",
-   "subject_ar": "التشريح",
-   "error_rate": 0.65,
-   "attempts": 26
+   "q_en": "Phosphorescence is emission that is delayed after the energy source is:",
+   "q_ar": "الفسفرة انبعاث متأخر بعد أن يكون مصدر الطاقة قد:",
+   "lecture_id": "physics_p06",
+   "subject_ar": "الفيزياء",
+   "error_rate": 0.63,
+   "attempts": 46
   },
   {
-   "q_en": "The function of the focusing cup is to:",
-   "q_ar": "وظيفة كأس التركيز هي:",
-   "lecture_id": "physics_p02",
-   "subject_ar": "الفيزياء",
+   "q_en": "The menisci are made of:",
+   "q_ar": "يتكوّن الغضروفان الهلاليان من:",
+   "lecture_id": "anatomy_t06",
+   "subject_ar": "التشريح",
    "error_rate": 0.62,
    "attempts": 53
   },
   {
-   "q_en": "A technologist receives an effective dose of 1.5 mSv every 3 months. Using the method of the lecture's examples, the annual effective dose is:",
-   "q_ar": "تقنيّ أشعة يتلقى جرعة فعّالة 1.5 mSv كل 3 أشهر. بطريقة أمثلة المحاضرة، الجرعة الفعّالة السنوية:",
-   "lecture_id": "protection_t04",
-   "subject_ar": "الوقاية",
-   "error_rate": 0.53,
-   "attempts": 15
+   "q_en": "The simplest type of grid is the:",
+   "q_ar": "أبسط أنواع الشبكات هي:",
+   "lecture_id": "equipment_p06",
+   "subject_ar": "الأجهزة",
+   "error_rate": 0.56,
+   "attempts": 57
   },
   {
-   "q_en": "Laterally the capsule attaches to the hollow on the medial surface of the:",
-   "q_ar": "تتصل الكبسولة من الجهة الوحشية بالتجويف على السطح الإنسي لـ:",
-   "lecture_id": "anatomy_t07",
+   "q_en": "Type A distal femoral fractures are:",
+   "q_ar": "كسور الجزء البعيد من عظم الفخذ من النوع A هي:",
+   "lecture_id": "anatomy_t02",
    "subject_ar": "التشريح",
-   "error_rate": 0.47,
-   "attempts": 13
+   "error_rate": 0.53,
+   "attempts": 15
   }
  ],
  "exam_period": {
