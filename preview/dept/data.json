@@ -221,11 +221,11 @@
      "readers_week": 62
     },
     {
-     "lecture_id": "equipment_p05",
-     "title_ar": "المرشِّحات (الترشيح) وطبقة نصف القيمة والإشعاع المتشتّت",
-     "title_en": "Filters: Types - Half-value layers - Scatter Radiation",
+     "lecture_id": "equipment_p04",
+     "title_ar": "تركيب الفلم والشاشات المقوّية (التجربة 4)",
+     "title_en": "Construction of Film and Intensifying Screens — Fourth Experiment in Practice",
      "kind": "practical",
-     "num": 5,
+     "num": 4,
      "readers_week": 59
     }
    ]
@@ -235,27 +235,27 @@
    "subject_ar": "الفيزياء",
    "items": [
     {
-     "lecture_id": "physics_t07",
+     "lecture_id": "physics_p07",
      "title_ar": "العوامل المؤثرة في طيف الأشعة وخرجها ومعامل التوهين الخطي وتفاعل الأشعة مع المادة",
-     "title_en": "Lecture 7: Factors Influencing X-Ray Spectra and Output; The Linear X-ray Attenuation Coefficient; Interaction of X-ray with Matter",
-     "kind": "theory",
+     "title_en": "Experiment (7): Factors Influencing X-Ray Spectra and Output; The Linear X-ray Attenuation Coefficient; Interaction of X-ray with Matter",
+     "kind": "practical",
      "num": 7,
+     "readers_week": 66
+    },
+    {
+     "lecture_id": "physics_t06",
+     "title_ar": "الإشعاع المميِّز وظاهرة التلألؤ",
+     "title_en": "Lecture 6: Characteristic Radiation and Luminescence Phenomenon",
+     "kind": "theory",
+     "num": 6,
      "readers_week": 65
     },
     {
-     "lecture_id": "physics_p01",
-     "title_ar": "مقدمة في الإشعاع وأنواعه",
-     "title_en": "Conventional Radiological Equipment Technology — First Experiment in practice: Introduction",
-     "kind": "practical",
-     "num": 1,
-     "readers_week": 64
-    },
-    {
-     "lecture_id": "physics_p02",
-     "title_ar": "أنبوب الأشعة والمحوّلة والمقوّم والمولّد",
-     "title_en": "X-ray Tube, Transformer, Rectifiers & X-ray Generator — Second Experiment in Practice",
-     "kind": "practical",
-     "num": 2,
+     "lecture_id": "physics_t09",
+     "title_ar": "توهين الأشعة السينية بالمريض ومواد التباين والامتصاص التفاضلي",
+     "title_en": "Lecture 9: Attenuation of X-ray by the Patient and Contrast Media; Differential Absorption",
+     "kind": "theory",
+     "num": 9,
      "readers_week": 64
     }
    ]
@@ -265,28 +265,28 @@
    "subject_ar": "الحاسوب",
    "items": [
     {
-     "lecture_id": "computer_t01",
-     "title_ar": "مفهوم الذكاء الاصطناعي",
-     "title_en": "The Concept of Artificial Intelligence",
+     "lecture_id": "computer_t04",
+     "title_ar": "الذكاء الاصطناعي والمجتمع والأخلاقيات",
+     "title_en": "Artificial Intelligence, Society and Ethics",
      "kind": "theory",
-     "num": 1,
-     "readers_week": 66
-    },
-    {
-     "lecture_id": "computer_t05",
-     "title_ar": "شبكات الحاسوب والأمن",
-     "title_en": "Computer Networks and Security",
-     "kind": "theory",
-     "num": 5,
+     "num": 4,
      "readers_week": 53
     },
     {
-     "lecture_id": "computer_t07",
-     "title_ar": "التجارة الإلكترونية والخدمات المصرفية الإلكترونية",
-     "title_en": "E-Commerce and Electronic Banking Services",
+     "lecture_id": "computer_t06",
+     "title_ar": "صيانة الحاسوب وتشخيص الأعطال",
+     "title_en": "Computer Troubleshooting",
      "kind": "theory",
-     "num": 7,
+     "num": 6,
      "readers_week": 45
+    },
+    {
+     "lecture_id": "computer_t03",
+     "title_ar": "تطبيقات الذكاء الاصطناعي في التعليم والرعاية الصحية",
+     "title_en": "AI Applications and Mechanisms in Education and Healthcare",
+     "kind": "theory",
+     "num": 3,
+     "readers_week": 44
     }
    ]
   },
@@ -300,85 +300,85 @@
      "title_en": "Crimes of the Baath Regime in Iraq — Summary 1",
      "kind": "theory",
      "num": 1,
-     "readers_week": 36
+     "readers_week": 18
     }
    ]
   }
  ],
  "hard_topics": [
   {
-   "topic_en": "The Ankle Joint",
-   "topic_ar": "مفصل الكاحل",
+   "topic_en": "Articulating Surfaces",
+   "topic_ar": "الأسطح المفصلية",
    "lecture_id": "anatomy_t07",
    "subject_ar": "التشريح",
-   "error_rate": 0.52,
-   "attempts": 89
+   "error_rate": 0.56,
+   "attempts": 24
   },
   {
-   "topic_en": "Parallel Grid",
-   "topic_ar": "الشبكة المتوازية وقطع الشبكة",
-   "lecture_id": "equipment_p06",
-   "subject_ar": "الأجهزة",
-   "error_rate": 0.37,
-   "attempts": 66
-  },
-  {
-   "topic_en": "Added Filtration, Luminescence and X-ray Fluorescence",
-   "topic_ar": "الترشيح المضاف والتلألؤ والفلورة بالأشعة السينية",
-   "lecture_id": "physics_p06",
+   "topic_en": "Influence of Electron Energy, Target Material and Filtration",
+   "topic_ar": "تأثير طاقة الإلكترون ومادة الهدف والترشيح",
+   "lecture_id": "physics_p05",
    "subject_ar": "الفيزياء",
-   "error_rate": 0.36,
-   "attempts": 52
+   "error_rate": 0.54,
+   "attempts": 45
   },
   {
-   "topic_en": "Knee Joint Capsule",
-   "topic_ar": "كبسولة مفصل الركبة",
+   "topic_en": "Compensating Filters",
+   "topic_ar": "المرشِّحات التعويضية",
+   "lecture_id": "equipment_p05",
+   "subject_ar": "الأجهزة",
+   "error_rate": 0.48,
+   "attempts": 50
+  },
+  {
+   "topic_en": "Sources of Occupational Radiation Exposure",
+   "topic_ar": "مصادر التعرّض المهني",
+   "lecture_id": "protection_t06",
+   "subject_ar": "الوقاية",
+   "error_rate": 0.48,
+   "attempts": 24
+  },
+  {
+   "topic_en": "The Knee Joint",
+   "topic_ar": "مفصل الركبة",
    "lecture_id": "anatomy_t06",
    "subject_ar": "التشريح",
-   "error_rate": 0.34,
+   "error_rate": 0.38,
    "attempts": 48
-  },
-  {
-   "topic_en": "Electromagnetic Radiation Characteristics — Key Wave Parameters",
-   "topic_ar": "خصائص الإشعاع الكهرومغناطيسي",
-   "lecture_id": "physics_p01",
-   "subject_ar": "الفيزياء",
-   "error_rate": 0.33,
-   "attempts": 53
   }
  ],
  "missed_questions": [
   {
-   "q_en": "Phosphorescence is emission that is delayed after the energy source is:",
-   "q_ar": "الفسفرة انبعاث متأخر بعد أن يكون مصدر الطاقة قد:",
-   "lecture_id": "physics_p06",
-   "subject_ar": "الفيزياء",
+   "q_en": "Bone scintigraphy can identify areas of increased bone activity such as a:",
+   "q_ar": "يحدد التصوير الومضاني للعظام مناطق زيادة النشاط العظمي مثل:",
+   "lecture_id": "anatomy_t07",
+   "subject_ar": "التشريح",
    "error_rate": 0.63,
-   "attempts": 46
+   "attempts": 14
   },
   {
-   "q_en": "The menisci are made of:",
-   "q_ar": "يتكوّن الغضروفان الهلاليان من:",
-   "lecture_id": "anatomy_t06",
-   "subject_ar": "التشريح",
-   "error_rate": 0.62,
-   "attempts": 53
+   "q_en": "Lower electron energy may increase patient dose without improving:",
+   "q_ar": "طاقة الإلكترون الأقل قد تزيد جرعة المريض دون تحسين:",
+   "lecture_id": "physics_p05",
+   "subject_ar": "الفيزياء",
+   "error_rate": 0.6,
+   "attempts": 26
   },
   {
-   "q_en": "The simplest type of grid is the:",
-   "q_ar": "أبسط أنواع الشبكات هي:",
-   "lecture_id": "equipment_p06",
-   "subject_ar": "الأجهزة",
-   "error_rate": 0.56,
-   "attempts": 57
+   "q_en": "The CT radiographer usually operates from:",
+   "q_ar": "يشغّل مصوّر CT الماسح عادةً من:",
+   "lecture_id": "protection_t06",
+   "subject_ar": "الوقاية",
+   "error_rate": 0.58,
+   "attempts": 28
   },
   {
-   "q_en": "Type A distal femoral fractures are:",
-   "q_ar": "كسور الجزء البعيد من عظم الفخذ من النوع A هي:",
-   "lecture_id": "anatomy_t02",
-   "subject_ar": "التشريح",
-   "error_rate": 0.53,
-   "attempts": 15
+   "q_en": "Muscle absorbs more X-rays than fat because it has:",
+   "q_ar": "تمتص العضلة أشعة أكثر من الدهون لأن لها:",
+   "lecture_id": "physics_t09",
+   "subject_ar": "الفيزياء",
+   "error_rate": 0.5,
+   "attempts": 16
   }
  ],
  "exam_period": {
