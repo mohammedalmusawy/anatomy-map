@@ -192,8 +192,8 @@
    "items": [
     {
      "lecture_id": "equipment_t05",
-     "title_ar": "أنواع الشبكات (الغريد)",
-     "title_en": "Grid Types",
+     "title_ar": "المرشِّحات وطبقة نصف القيمة والتحكم بالإشعاع المتشتّت (محدِّدات الحزمة والشبكة)",
+     "title_en": "Filters, Half-Value Layer, and Control of Scatter Radiation (Beam Restrictors and Grid Characteristics)",
      "kind": "theory",
      "num": 5,
      "readers_week": 69
@@ -201,7 +201,7 @@
     {
      "lecture_id": "equipment_t03",
      "title_ar": "أنبوب الأشعة السينية",
-     "title_en": "The X-Ray Tube",
+     "title_en": "The X-ray Tube",
      "kind": "theory",
      "num": 3,
      "readers_week": 62
